@@ -1,0 +1,9 @@
+﻿{
+  "heart_rate": 118,
+  "respiratory_rate": 27,
+  "temperature": 38.7,
+  "wbc_count": 16.9,
+  "lactate_level": 3.9,
+  "age": 78,
+  "num_comorbidities": 3
+}
